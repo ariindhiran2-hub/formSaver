@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formsaver</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    
+<div class="bas">
+    <form id="userForm" class="form-box">
+        <h2>Register Here</h2>
+
+        <!-- Username -->
+        <label for="username">Username:</label>
+        <input type="text" id="username" class="input-field" placeholder="Enter your name">
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" class="input-field" placeholder="Enter your email">
+        <br><br>
+
+        <!-- Number -->
+        <label for="num">password:</label>
+        <input type="password" id="num" class="input-field" placeholder="Enter password" autocomplete="current-password">  
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male" class="gender-option">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female" class="gender-option">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other" class="gender-option">
+        <label for="other">Other</label>
+        <br><br>
+
+        <!-- Course -->
+        <label for="course">Course:</label>
+        <select id="course" class="course-select">
+            <option value="">-- Select Course --</option>
+            <option value="java dsa">java dsa</option>
+            <option value="sql">sql</option>
+            <option value="bachend">backend</option>
+            <option value="frentent">frentend</option>
+            <option value="Java">Java</option>
+        </select>
+        <br><br>
+
+        <!-- Submit -->
+        <button type="submit" id="submitBtn" class="btn">Submit</button>
+    </form>
+</div>
+
+<div class="bag2">
+        
+            <table id="tab1">
+                <thead>
+                    <tr>
+                        <th>NAME</th>
+                        <th>EMAIL</th>
+                        <th>NUMBER</th>
+                        <th>GENDER</th>
+                        <th>COURSE</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+    </div>
+    <script defer src="project.js"></script>
+</body>
+</html>
+
